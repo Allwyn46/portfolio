@@ -5,7 +5,6 @@ import { gsap } from '../lib/gsapConfig'
 import { useLang, getAlternateHref } from '../hooks/useLang'
 import { getLenisInstance } from '../hooks/useLenisScroll'
 import { translations } from '../data/translations'
-import { HelloHelloLogo } from './HelloHelloLogo'
 
 const linkHoverDotClassName =
   "before:content-[''] before:block before:size-[0.625em] before:shrink-0 before:rounded-full before:scale-0 before:bg-transparent before:transition-[background-color_0.3s_ease-in-out,transform_0.3s_var(--ease-magic)] hover:before:scale-100 hover:before:bg-current [&>span]:inline-block [&>span]:-translate-x-[1.125em] [&>span]:transition-transform [&>span]:duration-300 [&>span]:ease-[var(--ease-magic)] hover:[&>span]:translate-x-0"
@@ -123,16 +122,11 @@ function MobileMenu({ isOpen, onClose, navItems, t, altHref }) {
         <div className="menu-footer text-off-white flex flex-col gap-4 text-left text-lg font-normal">
           <p>{t.footer.copyrightPrefix} ©2026</p>
           <div className="flex items-center justify-between gap-2">
-            <a href="https://www.hellohello.is" target="_blank" rel="noreferrer noopener">
-              <HelloHelloLogo className="mb-2" />
-              <span className="sr-only">++hellohello</span>
-            </a>
-            <a
-              target="_blank"
-              rel="noreferrer noopener"
-              href="https://www.hellohello.is/privacy-policy"
-            >
-              {t.footer.privacy}
+            <Link to={altHref.startsWith('/es') ? '/' : '/es'} onClick={onClose} className="font-medium tracking-tight">
+              Allwyn
+            </Link>
+            <a href="#carrera" onClick={onClose}>
+              {t.footer.contact}
             </a>
           </div>
         </div>
@@ -147,8 +141,8 @@ export function Navbar({ className = '', ...rest }) {
   const t = translations[lang]
   const [isOpen, setIsOpen] = useState(false)
 
-  const prefix = lang === 'en' ? '/en' : ''
-  const normalized = lang === 'en' ? pathname.replace(/^\/en(?=\/|$)/, '') || '/' : pathname
+  const prefix = lang === 'es' ? '/es' : ''
+  const normalized = pathname.replace(/^\/(en|es)(?=\/|$)/, '') || '/'
   const isHome = normalized === '/'
   const isProject = !isHome
 

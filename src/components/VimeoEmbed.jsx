@@ -47,7 +47,7 @@ export function VimeoEmbed({ vimeoId, coverImage, previewVideoUrl, className = '
       >
         <img
           src={coverImage}
-          alt="Dieste: La conciencia de la forma"
+          alt="Allwyn — Web Development"
           loading="lazy"
           width={1627}
           height={1184}
@@ -83,7 +83,7 @@ export function VimeoEmbed({ vimeoId, coverImage, previewVideoUrl, className = '
       </div>
       {playing && (
         <iframe
-          title="Dieste: La conciencia de la forma"
+          title="Allwyn — Web Development"
           src={`https://player.vimeo.com/video/${vimeoId}?autoplay=1&title=0&byline=0&portrait=0`}
           allow="autoplay; fullscreen; picture-in-picture"
           allowFullScreen

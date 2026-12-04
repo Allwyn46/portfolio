@@ -18,41 +18,58 @@ function AppRoutes() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/en" element={<HomePage />} />
+        <Route path="/es" element={<HomePage />} />
 
         <Route
-          path="/iglesia-de-cristo-obrero"
-          element={<ProjectPage uid="iglesia-de-cristo-obrero" />}
+          path="/crm-platform"
+          element={<ProjectPage uid="crm-platform" />}
         />
         <Route
-          path="/en/iglesia-de-cristo-obrero"
-          element={<ProjectPage uid="iglesia-de-cristo-obrero" />}
-        />
-
-        <Route
-          path="/casa-eladio-dieste"
-          element={<ProjectPage uid="casa-eladio-dieste" />}
+          path="/en/crm-platform"
+          element={<ProjectPage uid="crm-platform" />}
         />
         <Route
-          path="/en/casa-eladio-dieste"
-          element={<ProjectPage uid="casa-eladio-dieste" />}
+          path="/es/crm-platform"
+          element={<ProjectPage uid="crm-platform" />}
         />
 
         <Route
-          path="/iglesia-de-san-pedro"
-          element={<ProjectPage uid="iglesia-de-san-pedro" />}
+          path="/shopify-storefront"
+          element={<ProjectPage uid="shopify-storefront" />}
         />
         <Route
-          path="/en/iglesia-de-san-pedro"
-          element={<ProjectPage uid="iglesia-de-san-pedro" />}
+          path="/en/shopify-storefront"
+          element={<ProjectPage uid="shopify-storefront" />}
+        />
+        <Route
+          path="/es/shopify-storefront"
+          element={<ProjectPage uid="shopify-storefront" />}
         />
 
         <Route
-          path="/citricola-saltena"
-          element={<ProjectPage uid="citricola-saltena" />}
+          path="/ecommerce-engine"
+          element={<ProjectPage uid="ecommerce-engine" />}
         />
         <Route
-          path="/en/citricola-saltena"
-          element={<ProjectPage uid="citricola-saltena" />}
+          path="/en/ecommerce-engine"
+          element={<ProjectPage uid="ecommerce-engine" />}
+        />
+        <Route
+          path="/es/ecommerce-engine"
+          element={<ProjectPage uid="ecommerce-engine" />}
+        />
+
+        <Route
+          path="/shopify-app-suite"
+          element={<ProjectPage uid="shopify-app-suite" />}
+        />
+        <Route
+          path="/en/shopify-app-suite"
+          element={<ProjectPage uid="shopify-app-suite" />}
+        />
+        <Route
+          path="/es/shopify-app-suite"
+          element={<ProjectPage uid="shopify-app-suite" />}
         />
 
         <Route path="*" element={<NotFoundPage />} />

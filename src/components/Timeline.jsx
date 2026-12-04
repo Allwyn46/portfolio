@@ -29,7 +29,7 @@ function TimelineCard({ item, lang, comingSoonLabel, startPosition, size }) {
   const [loaded, setLoaded] = useState(false)
   const title = item.title[lang]
   const alt = item.alt[lang]
-  const prefix = lang === 'en' ? '/en' : ''
+  const prefix = lang === 'es' ? '/es' : ''
   const href = item.slug ? `${prefix}/${item.slug}` : null
   const isComingSoon = Boolean(title && !href)
 

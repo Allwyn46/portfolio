@@ -10,7 +10,7 @@ import { workNavItems } from '../data/projects'
 export function WorkNav({ currentUid }) {
   const lang = useLang()
   const labels = translations[lang].workNav
-  const prefix = lang === 'en' ? '/en' : ''
+  const prefix = lang === 'es' ? '/es' : ''
 
   const rootRef = useRef(null)
   const boxRef = useRef(null)

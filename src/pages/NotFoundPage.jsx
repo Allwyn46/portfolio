@@ -7,7 +7,7 @@ import { ProjectHeader } from '../components/ProjectHeader'
 export function NotFoundPage() {
   const lang = useLang()
   const t = translations[lang]
-  const homeHref = lang === 'en' ? '/en' : '/'
+  const homeHref = lang === 'es' ? '/es' : '/'
 
   return (
     <>

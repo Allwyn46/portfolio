@@ -1,742 +1,739 @@
 export const workNavItems = [
   {
-    uid: "iglesia-de-cristo-obrero",
-    year: 1958,
-    title: { es: "Iglesia de Cristo Obrero", en: "Church of Cristo Obrero" },
-    src: "https://images.prismic.io/eladio-dieste/aYFteN0YXLCxVSgn_iglesia-de-cristo-obrero-atlantida.jpg?auto=format%2Ccompress&w=200&h=150&fit=crop&q=75",
+    uid: 'crm-platform',
+    year: 2024,
+    title: { es: 'Plataforma CRM B2B', en: 'B2B CRM Platform' },
+    src: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=200&h=150&q=75',
   },
   {
-    uid: "casa-eladio-dieste",
-    year: 1962,
-    title: { es: "Casa Eladio Dieste", en: "Eladio Dieste House" },
-    src: "https://images.prismic.io/eladio-dieste/aYJezN0YXLCxVVIj_casa-eladio-dieste.jpg?auto=format%2Ccompress&w=200&h=150&fit=crop&q=75",
+    uid: 'shopify-storefront',
+    year: 2025,
+    title: { es: 'Storefront Shopify', en: 'Shopify Storefront' },
+    src: 'https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=200&h=150&q=75',
   },
   {
-    uid: "iglesia-de-san-pedro",
-    year: 1967,
-    title: { es: "Iglesia de San Pedro", en: "Church of San Pedro" },
-    src: "https://images.prismic.io/eladio-dieste/aYF34t0YXLCxVShk_iglesia-de-san-pedro-durazno.jpg?auto=format%2Ccompress&w=200&h=150&fit=crop&q=75",
+    uid: 'ecommerce-engine',
+    year: 2025,
+    title: { es: 'Motor E-Commerce', en: 'E-Commerce Engine' },
+    src: 'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?auto=format&fit=crop&w=200&h=150&q=75',
   },
   {
-    uid: "citricola-saltena",
-    year: 1976,
-    title: { es: "Citrícola Salteña S.A.", en: "Citrícola Salteña S.A." },
-    src: "https://images.prismic.io/eladio-dieste/aYF6sd0YXLCxVSij_citricola-saltena-hero.jpg?auto=format%2Ccompress&w=200&h=150&fit=crop&q=75",
+    uid: 'shopify-app-suite',
+    year: 2026,
+    title: { es: 'Suite Shopify & CRM', en: 'Shopify & CRM Suite' },
+    src: 'https://images.unsplash.com/photo-1619410283995-43d9134e7656?auto=format&fit=crop&w=200&h=150&q=75',
   },
-];
+]
 
 export const projects = {
-  "iglesia-de-cristo-obrero": {
-    uid: "iglesia-de-cristo-obrero",
-    year: "1958",
+  'crm-platform': {
+    uid: 'crm-platform',
+    year: '2024',
     es: {
       seo: {
-        title: "Iglesia de Cristo Obrero - Eladio Dieste",
+        title: 'Plataforma CRM B2B - Allwyn',
         description:
-          "La Iglesia de Cristo Obrero, ubicada en Atlántida, Uruguay, es una obra maestra del arquitecto uruguayo Eladio Dieste. Diseñada en 1958, la iglesia es un ejemplo de la arquitectura moderna y la simplicidad funcional, con un enfoque en la luz y el espacio interior.",
+          'Sistema CRM web desarrollado por Allwyn para gestión de leads, pipelines comerciales, permisos por rol y seguimiento automatizado.',
         ogImage:
-          "https://images.prismic.io/eladio-dieste/abHhY1xvIZEnjlsr_MiniaturaIglesiaAtla%CC%81ntida.jpg?auto=format,compress&rect=0,0,1200,630&w=2400&h=1260",
+          'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=2400&h=1260&q=80',
       },
-      title: "Iglesia de Cristo Obrero",
-      locationShort: "Atlántida",
+      title: 'Plataforma CRM B2B',
+      locationShort: 'React & REST API',
       heroImage: {
-        src: "https://images.prismic.io/eladio-dieste/aYFteN0YXLCxVSgn_iglesia-de-cristo-obrero-atlantida.jpg?auto=format,compress",
-        alt: "Iglesia de Cristo Obrero",
-        credits: "Foto: Gonzalo Viramonte",
+        src: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Plataforma CRM B2B',
+        credits: 'Rol: Front-End & Integraciones',
       },
       introPrimary:
-        "Al ingresar a la Iglesia de Atlántida se percibe que la arquitectura puede conmover. El dinámico juego de curvas en muros y techo, el delicado tratamiento de la luz y el arte en el uso del ladrillo, brindan una vivencia singular en la percepción y uso del espacio.",
+        'Diseñé y desarrollé las vistas principales de un CRM B2B para equipos comerciales con alto volumen diario de contactos. El objetivo fue reemplazar hojas de cálculo dispersas por un tablero ágil con estados claros, filtros instantáneos y actualización optimista.',
       introSecondary:
-        "El ladrillo cobra protagonismo. Al fondo del presbiterio, una pared rugosa de ladrillos entrelazados y con iluminación ascendente delimita el espacio interior sin un corte brusco. Al mismo tiempo, el muro calado que encierra el coro vincula el interior con el exterior mediante delicados juegos de luz.",
+        'Cada ficha de cliente centraliza historial de llamadas, notas internas, tareas pendientes y cotizaciones asociadas, reduciendo el tiempo de respuesta del equipo comercial.',
       fullBleed: {
-        src: "https://images.prismic.io/eladio-dieste/aZ9dMsFoBIGEgzsY_image.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Interior de la Iglesia de Cristo Obrero",
+        src: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Arquitectura modular de vistas CRM',
         width: 2880,
         height: 1800,
-        credits: "Foto: Nicolas Barriola",
+        credits: 'Stack: React · Tailwind · APIs',
         caption:
-          'Dieste, apodado "el señor de los ladrillos", concebió esta iglesia como un espacio de profunda espiritualidad y cercanía con el feligrés, alejado de la monumentalidad tradicional. Él mismo la consideraba "su Facultad de Arquitectura" y una obra que le cambió la vida.',
+          'La interfaz combina vistas de kanban y tabla de alto rendimiento con paginación controlada, búsqueda con debounce y control de acceso basado en roles para vendedores y supervisores.',
       },
       quote1:
-        '"En el proyecto de esta iglesia, …procuré un estilo a la vez severo y amable de piedad, con una gran confianza en el espíritu cristiano de los humildes que han de usarla … Que la iglesia como arquitectura, no fuera un obstáculo para una piedad verdadera sino su manifestación primera."',
+        '“Cuando un CRM carga lento o esconde el siguiente paso de seguimiento, el equipo deja de usarlo. La prioridad fue que cada acción tomara menos de dos clics.”',
       body1:
-        "La idea de la iglesia nació a partir de un encargo con presupuesto acotado, lo que llevó a Dieste a idear soluciones creativas y económicas, empleando materiales simples y accesibles. Su enfoque se centró en la “razón estructural” y el uso “racional y económico de los materiales”, mostrando que la austeridad puede generar una gran belleza estética.",
+        'Se implementaron formularios validados, estados de carga predecibles y sincronización bidireccional mediante webhooks con formularios web de captación de leads.',
       triImages: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtS90YXLCxVSgX_tri-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Detalle constructivo de la Iglesia de Cristo Obrero",
+          src: 'https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Módulo de gestión de oportunidades',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtVt0YXLCxVSgY_tri-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Muros ondulados de la Iglesia de Cristo Obrero",
+          src: 'https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Flujo de estados y recordatorios',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtYt0YXLCxVSgh_tri-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Bóvedas de cerámica armada en Atlántida",
+          src: 'https://images.unsplash.com/photo-1686061592689-312bbfb5c055?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Reportes de conversión por etapa',
           width: 912,
           height: 1200,
-          credits: "Fotos: Archivo SMA (FADU, UDELAR)",
+          credits: 'CRM Pipeline · 2024',
         },
       ],
       quote2:
-        "\"Me parecía -y lo es- una aberración, que la iglesia fuera sólo cosa de curas, de 'especialistas'; o era de todos, o traicionaba su esencia comunitaria… La iglesia fue pensada de modo que todos se sintieran comunitariamente actores de la liturgia.\"",
+        '“La trazabilidad completa desde el primer clic hasta el cierre permitió detectar cuellos de botella reales en el embudo comercial.”',
       body2:
-        "El ladrillo es el material principal, elegido no solo por su resistencia sino también por su valor expresivo. Dieste lo trabajaba con una sensibilidad que buscaba rendir tributo a la humildad de los fieles. Las texturas generadas por su disposición realzan cada sector y aportan calidez al entorno. La luz, elemento clave en la obra de Dieste, está minuciosamente pensada en la Iglesia de Atlántida para intensificar la calidez y la emoción del espacio interior, creando un ambiente íntimo y contemplativo.",
+        'Además de las vistas de pipeline, desarrollé componentes reutilizables de filtros, exportación CSV y alertas de seguimiento vencido integradas con notificaciones internas.',
       stack: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtN90YXLCxVSgV_slide-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Iglesia de Cristo Obrero vista interior",
-          credits: "Foto: Gonzalo Viramonte",
+          src: 'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Pipeline de oportunidades CRM',
+          credits: 'Módulo 01 · Pipeline',
           description:
-            "El comulgatorio se incorpora al presbiterio, elevando a los fieles un escalón al momento de comulgar. Así, el fiel accede al presbiterio, envuelto por sus muros y sobre su propio piso. La luz, dispuesta con intención, proviene desde el fondo y se concentra en la figura de Jesús, acentuando su presencia.",
+            'Tablero de etapas comerciales con reasignación de leads, filtros combinados por propietario y fecha, y métricas rápidas por columna.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtK90YXLCxVSgU_slide-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Muros conoides de ladrillo armado",
-          credits: "Foto: Gonzalo Viramonte",
+          src: 'https://images.unsplash.com/photo-1542744173-05336fcc7ad4?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Timeline de actividad por cliente',
+          credits: 'Módulo 02 · Ficha de Cliente',
           description:
-            "Cada muro, está compuesto por una serie de conoides con directriz recta en la base y una forma ondulada en la parte superior (una parábola y dos medias parábolas unidas por una onda). Para su construcción, se definió previamente la superficie reglada utilizando alambres de acero sujetos a las directrices.",
+            'Línea de tiempo unificada con correos, notas, cambios de estado y pedidos previos vinculados al contacto.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtHt0YXLCxVSgT_slide-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Construcción de la bóveda con cimbra móvil",
-          credits: "Foto: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1599658880436-c61792e70672?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Automatización y permisos CRM',
+          credits: 'Módulo 03 · Automatizaciones',
           description:
-            "El techo se construyó con una cimbra móvil sobre la que se moldeaba la bóveda en tramos de 6 m, y que se usó, por lo tanto, seis veces. El descimbrado se hacía como es lo usual en nuestra práctica constructiva, al otro día de terminado el tramo correspondiente.",
+            'Reglas de asignación automática según origen del lead y permisos diferenciados para administración y ventas.',
         },
       ],
       outro: {
-        location:
-          "Ubicación: Ruta 11 Km. 164, Estación Atlántida, Canelones, Uruguay",
+        location: 'Stack: React, JavaScript, REST APIs, Tailwind CSS',
         quote:
-          "“No hice ese esfuerzo para que vayan los turistas a visitarla, ni para que se publique en revistas extranjeras; lo hice como creyente, construyendo un templo para otros fieles como yo.”",
-        src: "https://images.prismic.io/eladio-dieste/aYFs-N0YXLCxVSgM_outro.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Detalle vertical de la Iglesia de Cristo Obrero",
+          '“Un CRM bien diseñado ordena la operación diaria y convierte datos dispersos en decisiones claras.”',
+        src: 'https://images.unsplash.com/photo-1631624215749-b10b3dd7bca7?auto=format&fit=crop&w=1150&h=1710&q=80',
+        alt: 'Resumen técnico de Plataforma CRM B2B',
         width: 575,
         height: 855,
-        credits: "Foto: ESPACIO Gris",
+        credits: 'Allwyn · CRM',
       },
     },
     en: {
       seo: {
-        title: "Church of Cristo Obrero - Eladio Dieste",
+        title: 'B2B CRM Platform - Allwyn',
         description:
-          "Church of Cristo Obrero (Atlántida, 1958) by Eladio Dieste. A masterpiece of modern architecture focused on light, interior space, and functional simplicity.",
+          'Web CRM platform built by Allwyn for lead management, sales pipelines, role-based permissions, and automated follow-ups.',
         ogImage:
-          "https://images.prismic.io/eladio-dieste/abHhY1xvIZEnjlsr_MiniaturaIglesiaAtla%CC%81ntida.jpg?auto=format,compress&rect=0,0,1200,630&w=2400&h=1260",
+          'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=2400&h=1260&q=80',
       },
-      title: "Church of Cristo Obrero",
-      locationShort: "Atlántida",
+      title: 'B2B CRM Platform',
+      locationShort: 'React & REST API',
       heroImage: {
-        src: "https://images.prismic.io/eladio-dieste/aYFteN0YXLCxVSgn_iglesia-de-cristo-obrero-atlantida.jpg?auto=format,compress",
-        alt: "Church of Cristo Obrero",
-        credits: "Photo: Gonzalo Viramonte",
+        src: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1920&q=80',
+        alt: 'B2B CRM Platform',
+        credits: 'Role: Front-End & Integrations',
       },
       introPrimary:
-        "Upon entering the Church of Atlántida, it can be perceived that architecture can be deeply moving. The dynamic interplay of curves in the walls and roof, the delicate treatment of light, and the masterful use of brick offer a singular experience in the perception and use of space.",
+        'I built the core interfaces of a B2B CRM tailored for sales teams handling high daily lead volume. The goal was to replace fragmented spreadsheets with a responsive workspace offering clear deal stages, instant filtering, and optimistic updates.',
       introSecondary:
-        "Brick takes on a central role. At the back of the presbytery, a rough wall of interwoven bricks, lit from below, defines the interior space without an abrupt boundary. At the same time, the perforated wall enclosing the choir connects the interior with the exterior through subtle plays of light.",
+        'Each customer record consolidates call logs, internal notes, scheduled tasks, and linked quotes, cutting follow-up turnaround across the sales team.',
       fullBleed: {
-        src: "https://images.prismic.io/eladio-dieste/aZ9dMsFoBIGEgzsY_image.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Interior of the Church of Cristo Obrero",
+        src: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Modular CRM view architecture',
         width: 2880,
         height: 1800,
-        credits: "Photo: Nicolás Barriola",
+        credits: 'Stack: React · Tailwind · APIs',
         caption:
-          "Dieste, nicknamed “the master of brick,” conceived this church as a space of deep spirituality and closeness to the congregation, distancing it from traditional monumentality. He himself considered it “his School of Architecture” and a work that changed his life.",
+          'The UI pairs kanban and high-density table views with controlled pagination, debounced search, and role-based access control for reps and managers.',
       },
       quote1:
-        "“In the design of this church, …I sought a style that would be both austere and gentle in its piety, with great trust in the Christian spirit of the humble people who would use it… So that the church, as architecture, would not be an obstacle to true devotion but its first expression.”",
+        '“When a CRM feels sluggish or hides the next follow-up step, teams stop updating it. Every common action had to take two clicks or fewer.”',
       body1:
-        "The idea for the church arose from a commission with a limited budget, which led Dieste to devise creative and economical solutions using simple, accessible materials. His approach focused on “structural reasoning” and the “rational and economical use of materials,” demonstrating that austerity can produce great aesthetic beauty.",
+        'Implemented schema-validated forms, predictable loading states, and webhook-driven lead ingestion from external landing pages.',
       triImages: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtS90YXLCxVSgX_tri-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Construction detail of Church of Cristo Obrero",
+          src: 'https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Deal management module',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtVt0YXLCxVSgY_tri-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Undulating brick walls of Church of Cristo Obrero",
+          src: 'https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Stage transition and reminder workflow',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtYt0YXLCxVSgh_tri-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Reinforced brick vaults in Atlántida",
+          src: 'https://images.unsplash.com/photo-1686061592689-312bbfb5c055?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Stage conversion reporting',
           width: 912,
           height: 1200,
-          credits: "Photos: Archivo SMA (FADU, UDELAR)",
+          credits: 'CRM Pipeline · 2024',
         },
       ],
       quote2:
-        "“It seemed to me -and it still does- an aberration for the church to belong only to priests, to ‘specialists’; either it belonged to everyone, or it betrayed its communal essence… The church was conceived so that everyone would feel collectively involved as participants in the liturgy.”",
+        '“End-to-end visibility from first touch to closed deal helped the team pinpoint real bottlenecks in the funnel.”',
       body2:
-        "Brick is the primary material, chosen not only for its strength but also for its expressive value. Dieste worked with it sensitively, seeking to pay tribute to the humility of the faithful. The textures created by its arrangement enhance each area and bring warmth to the space. Light, a key element in Dieste’s work, is meticulously designed in the Church of Atlántida to intensify the warmth and emotional impact of the interior, creating an intimate and contemplative atmosphere.",
+        'Alongside pipeline views, I built reusable filter bars, CSV export workflows, and overdue-task alerts tied into internal notifications.',
       stack: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtN90YXLCxVSgV_slide-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Iglesia de Cristo Obrero vista interior",
-          credits: "Photo: Gonzalo Viramonte",
+          src: 'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1920&q=80',
+          alt: 'CRM deal pipeline view',
+          credits: 'Module 01 · Pipeline',
           description:
-            "The communion rail is integrated into the presbytery, raising the faithful by one step at the moment of communion. In this way, the congregant enters the presbytery, embraced by its walls and standing on its own floor. Light, deliberately arranged, comes from the back and concentrates on the figure of Jesus, emphasizing his presence.",
+            'Stage-based board with lead reassignment, combined owner/date filters, and real-time column totals.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtK90YXLCxVSgU_slide-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Conoid reinforced brick walls",
-          credits: "Photo: Gonzalo Viramonte",
+          src: 'https://images.unsplash.com/photo-1542744173-05336fcc7ad4?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Customer activity timeline',
+          credits: 'Module 02 · Contact Record',
           description:
-            "Each wall is composed of a series of conoids with straight directrices at the base and an undulating form at the top (a parabola and two half-parabolas joined by a wave). For their construction, the ruled surface was defined in advance using steel wires fixed to the guiding lines.",
+            'Unified activity timeline capturing emails, notes, stage transitions, and past order history.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYFtHt0YXLCxVSgT_slide-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Vault construction with movable formwork",
-          credits: "Photo: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1599658880436-c61792e70672?auto=format&fit=crop&w=1920&q=80',
+          alt: 'CRM automation and permissions',
+          credits: 'Module 03 · Automation',
           description:
-            "The roof was built using a movable formwork on which the vault was shaped in 6-meter sections, and therefore reused six times. The removal of the formwork followed standard local construction practice, taking place the day after each section was completed.",
+            'Automatic lead routing rules by acquisition channel and granular permissions for sales and admin roles.',
         },
       ],
       outro: {
-        location:
-          "Location: Route 11, Km. 164, Estación Atlántida, Canelones, Uruguay",
+        location: 'Stack: React, JavaScript, REST APIs, Tailwind CSS',
         quote:
-          "“I did not make this effort so that tourists would come to visit it, nor for it to be published in foreign magazines; I did it as a believer, building a temple for other faithful people like myself.”",
-        src: "https://images.prismic.io/eladio-dieste/aYFs-N0YXLCxVSgM_outro.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Vertical detail of Church of Cristo Obrero",
+          '“A well-structured CRM brings clarity to daily operations and turns scattered customer data into action.”',
+        src: 'https://images.unsplash.com/photo-1631624215749-b10b3dd7bca7?auto=format&fit=crop&w=1150&h=1710&q=80',
+        alt: 'Technical summary of B2B CRM Platform',
         width: 575,
         height: 855,
-        credits: "Photo: ESPACIO Gris",
+        credits: 'Allwyn · CRM',
       },
     },
   },
-  "casa-eladio-dieste": {
-    uid: "casa-eladio-dieste",
-    year: "1962",
+  'shopify-storefront': {
+    uid: 'shopify-storefront',
+    year: '2025',
     es: {
       seo: {
-        title: "Casa Eladio Dieste - Eladio Dieste",
+        title: 'Storefront Shopify - Allwyn',
         description:
-          "Casa Eladio Dieste (Punta Gorda, 1962): la vivienda familiar del ingeniero, diseñada para una familia numerosa con bóvedas y muros de ladrillo armado.",
+          'Tienda Shopify personalizada con secciones Online Store 2.0, Liquid, metafields y carrito lateral dinámico.',
         ogImage:
-          "https://images.prismic.io/eladio-dieste/abHhSFxvIZEnjlsp_MiniaturaCasaEladioDieste.jpg?auto=format,compress&rect=0,0,1200,630&w=2400&h=1260",
+          'https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=2400&h=1260&q=80',
       },
-      title: "Casa Eladio Dieste",
-      locationShort: "Punta Gorda",
+      title: 'Storefront Shopify',
+      locationShort: 'Liquid & OS 2.0',
       heroImage: {
-        src: "https://images.prismic.io/eladio-dieste/aYJezN0YXLCxVVIj_casa-eladio-dieste.jpg?auto=format,compress",
-        alt: "Casa Eladio Dieste",
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        src: 'https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Storefront Shopify',
+        credits: 'Rol: Shopify Developer',
       },
       introPrimary:
-        "Diseñada por el propio Eladio Dieste para su familia, esta casa debía dar respuesta a las necesidades de un hogar numeroso: los padres, once hijos y una empleada. El planteo de su distribución se basó en una serie de premisas clave que detallamos a continuación (sin que su orden implique necesariamente una prioridad, sino una guía para su análisis):",
+        'Construí y optimicé sitios web en Shopify utilizando arquitectura Online Store 2.0, secciones modulares en Liquid y JavaScript ligero para lograr tiendas editables por el equipo de marketing sin sacrificar velocidad.',
       introSecondary:
-        "La vivienda se ubica en un lote de 12 por 50 metros con una orientación Noroeste-Sureste, aprovechando una pendiente del 10% que desciende hacia la costa. Gracias a la topografía y a un desnivel pronunciado tras la calle frontal, la casa goza de una vista privilegiada y despejada hacia el mar.",
+        'Cada colección y página de producto integra selectores de variantes, metafields dinámicos y un drawer de carrito en tiempo real conectado al Cart API de Shopify.',
       fullBleed: {
-        src: "https://images.prismic.io/eladio-dieste/aYJ1t90YXLCxVVR-_casa-eladio-dieste-full.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Casa Eladio Dieste vista general",
+        src: 'https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Arquitectura visual de tienda Shopify',
         width: 2880,
         height: 1800,
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        credits: 'Shopify · Liquid · Cart API',
         caption:
-          "Se priorizó el acondicionamiento natural mediante aleros, árboles y vegetación caduca. Un ejemplo es la pérgola de ladrillo calado frente al estar: sus enredaderas brindan sombra en verano y permiten el paso del sol en invierno.",
+          'Se priorizó la experiencia móvil con carga progresiva de imágenes, bloques reutilizables desde el editor de temas y cálculo inmediato de envío gratuito dentro del carrito lateral.',
       },
       quote1:
-        '"Buscar que los ambientes den a espacios exteriores que los prolonguen, de manera que sin una gran área edificada, y por lo tanto a bajo costo, se tenga una sensación de amplitud y nobleza."',
+        '“Una tienda Shopify exitosa debe darle autonomía total al equipo comercial para lanzar campañas manteniendo tiempos de carga mínimos en móvil.”',
       body1:
-        "Se aprovechó la pendiente para que la planta principal sea casi continua, con apenas tres escalones de diferencia. No se elevó todo al nivel superior para no restarle luz al patio central ni dejar el dormitorio de abajo demasiado enterrado.",
+        'Reduje scripts de terceros innecesarios, estructuré plantillas JSON por colección y configuré esquemas claros en Liquid para banners, guías de talles y preguntas frecuentes.',
       triImages: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJ1-d0YXLCxVVSG_casa-eladio-tri-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Interior de Casa Eladio Dieste",
+          src: 'https://images.unsplash.com/photo-1539278383962-a7774385fa02?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Secciones modulares en Shopify OS 2.0',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJ1-d0YXLCxVVSH_casa-eladio-tri-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Patio y bóvedas de Casa Eladio Dieste",
+          src: 'https://images.unsplash.com/photo-1677693972403-db681288b5da?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Página de producto con variantes y metafields',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJ1-t0YXLCxVVSI_casa-eladio-tri-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Detalle en ladrillo de Casa Eladio Dieste",
+          src: 'https://images.unsplash.com/photo-1525373698358-041e3a460346?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Carrito lateral conectado a Shopify Ajax API',
           width: 912,
           height: 1200,
-          credits: "Fotos: Archivo SMA (FADU, UDELAR)",
+          credits: 'Shopify Theme · 2025',
         },
       ],
       quote2:
-        "El diseño se propuso, en primer lugar, capturar las vistas marinas sin sacrificar la intimidad y el carácter de recogimiento de la vivienda, logrando un equilibrio entre la apertura al paisaje y la protección del hogar.",
+        'El objetivo principal fue mejorar la tasa de agregado al carrito simplificando la selección de variantes, disponibilidad de stock y costos de envío antes del checkout.',
       body2:
-        "Para ello, se buscó que todas las habitaciones contaran con una orientación óptima hacia el norte o noreste. Asimismo, en lugar de proyectar un único salón de grandes dimensiones dividido solo por el mobiliario, se optó por multiplicar los espacios de convivencia. Esta estructura más compleja, que integra un comedor, un estar común y un estudio, todos conectados pero independientes a la vez, permite que los habitantes elijan entre el encuentro social o la privacidad, ofreciendo una flexibilidad espacial que se adapta a los distintos momentos del día.",
+        'Para lograrlo, combiné secciones Liquid optimizadas con componentes interactivos sin dependencias pesadas, logrando transiciones limpias entre colecciones, filtros de etiquetas y actualización instantánea de cantidades.',
       stack: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJfnd0YXLCxVVIu_casa-eladio-dieste-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Espacios familiares en Casa Eladio Dieste",
-          credits: "Foto: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1602576666092-bf6447a729fc?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Secciones editables en Theme Editor',
+          credits: 'Detalle 01 · OS 2.0',
           description:
-            'Más allá del entorno natural, Dieste buscó enriquecer el "paisaje humano" fomentando el contacto visual entre los habitantes. Para él, la arquitectura debía facilitar que la familia se viera entre sí en los distintos ambientes, bajo la premisa de que la conexión humana es lo que verdaderamente dota de sentido a la vista del mar o las estrellas.',
+            'Esquemas de configuración flexibles en Liquid para que el equipo edite hero banners, grillas destacadas y bloques promocionales sin tocar código.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJfqd0YXLCxVVIv_casa-eladio-dieste-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Vanos medidos y ladrillo en Casa Eladio Dieste",
-          credits: "Foto: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1504707748692-419802cf939d?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Carrito lateral y venta cruzada',
+          credits: 'Detalle 02 · Ajax Cart',
           description:
-            "Para Dieste, la apertura al exterior debía ser equilibrada, cuestionando el uso excesivo del vidrio en la arquitectura moderna. Sostenía que las grandes superficies vidriadas no solo encarecen el acondicionamiento térmico en un clima destemplado como el uruguayo, sino que, fundamentalmente, diluyen la sensación de abrigo que una casa debe proporcionar. Por ello, diseñó los vanos con medida, priorizando ese carácter ancestral de protección y refugio.",
+            'Drawer lateral con barra de envío gratis, actualización de cantidades sin recargar la página y recomendaciones de productos complementarios.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJfsd0YXLCxVVIx_casa-eladio-dieste-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Patio inglés y planta baja de Casa Eladio Dieste",
-          credits: "Foto: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1573867607131-872f83689352?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Metafields y SEO en Shopify',
+          credits: 'Detalle 03 · Performance',
           description:
-            "Para alojar a los once hijos según sexo y edad, se requerían cuatro dormitorios que no cabían en el ancho del terreno. Por eso, el de los cuatro hijos mayores se ubicó en planta baja con iluminación de un patio inglés; así se evitó una planta alta que habría complicado el funcionamiento y alterado la escala de los patios interiores.",
+            'Metafields estructurados para especificaciones técnicas, datos enriquecidos JSON-LD y optimización de imágenes responsivas.',
         },
       ],
       outro: {
-        location: "Ubicación: Mar Antártico 1227, Montevideo, Uruguay",
+        location: 'Stack: Shopify, Liquid, Storefront API, CSS/JS',
         quote:
-          "“Baste aquí decir que es muy difícil, por razones estrictamente racionales de economía en la construcción, calidad de acondicionamiento obtenido y de terminación, hacer una vivienda del tipo de la que nos ocupa con un material que sea más adecuado que el ladrillo.”",
-        src: "https://images.prismic.io/eladio-dieste/aYJfJN0YXLCxVVIp_casa-eladio-dieste-outro.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Vista exterior de Casa Eladio Dieste",
+          '“Cuidar cada detalle del storefront—desde el primer scroll hasta el botón de compra—marca la diferencia en cualquier tienda Shopify.”',
+        src: 'https://images.unsplash.com/photo-1586880244406-556ebe35f282?auto=format&fit=crop&w=1150&h=1710&q=80',
+        alt: 'Resumen de proyecto Storefront Shopify',
         width: 1150,
         height: 1710,
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        credits: 'Allwyn · Shopify',
       },
     },
     en: {
       seo: {
-        title: "Eladio Dieste House - Eladio Dieste",
+        title: 'Shopify Storefront - Allwyn',
         description:
-          "Eladio Dieste House (Punta Gorda, 1962): the engineer's family home for a large household, built with reinforced-brick vaults and walls.",
+          'Custom Shopify storefront built by Allwyn featuring Online Store 2.0 sections, Liquid, metafields, and an instant slide-out cart.',
         ogImage:
-          "https://images.prismic.io/eladio-dieste/abHhSFxvIZEnjlsp_MiniaturaCasaEladioDieste.jpg?auto=format,compress&rect=0,0,1200,630&w=2400&h=1260",
+          'https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=2400&h=1260&q=80',
       },
-      title: "Eladio Dieste House",
-      locationShort: "Punta Gorda",
+      title: 'Shopify Storefront',
+      locationShort: 'Liquid & OS 2.0',
       heroImage: {
-        src: "https://images.prismic.io/eladio-dieste/aYJezN0YXLCxVVIj_casa-eladio-dieste.jpg?auto=format,compress",
-        alt: "Eladio Dieste House",
-        credits: "Photo: Archivo SMA (FADU, UDELAR)",
+        src: 'https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Shopify Storefront',
+        credits: 'Role: Shopify Developer',
       },
       introPrimary:
-        "Designed by Eladio Dieste himself for his family, this house was conceived to meet the needs of a large household: the parents, eleven children, and a domestic worker. Its spatial organization was based on a series of key premises outlined below (not as a hierarchy of priorities, but rather as a guide for analysis).",
+        'I built and customized Shopify storefronts on Online Store 2.0 architecture, pairing modular Liquid sections with lightweight JavaScript so marketing teams can launch campaigns without compromising page speed.',
       introSecondary:
-        "The house sits on a 12-by-50-meter plot oriented northwest–southeast, taking advantage of a 10% slope that descends toward the coast. Thanks to the topography and a pronounced drop beyond the front street, the house enjoys an unobstructed and privileged view of the sea.",
+        'Every collection and product page integrates variant selectors, dynamic metafields, and a real-time cart drawer wired directly to Shopify’s Cart API.',
       fullBleed: {
-        src: "https://images.prismic.io/eladio-dieste/aYJ1t90YXLCxVVR-_casa-eladio-dieste-full.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "General view of Eladio Dieste House",
+        src: 'https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Shopify storefront layout architecture',
         width: 2880,
         height: 1800,
-        credits: "Photo: Archivo SMA (FADU, UDELAR)",
+        credits: 'Shopify · Liquid · Cart API',
         caption:
-          "Natural climate control was prioritized through the use of overhangs, trees, and deciduous vegetation. One example is the perforated brick pergola in front of the living area: its climbing plants provide shade in summer while allowing sunlight to filter through in winter.",
+          'Mobile shopping took priority with responsive image loading, reusable Theme Editor blocks, and live free-shipping progress inside the slide-out cart.',
       },
       quote1:
-        '"Seeking to have interior environments open onto outdoor spaces that extend them, so that without a large built area, and therefore at a low cost, one achieves a sense of spaciousness and nobility."',
+        '“A high-performing Shopify storefront gives merchants full editorial control while keeping mobile load times fast.”',
       body1:
-        "The slope was used to create an almost continuous main floor, with a difference of only three steps. The entire plan was not raised to an upper level in order to preserve light in the central courtyard and to avoid burying the lower bedroom too deeply.",
+        'Trimmed heavy third-party scripts, structured collection JSON templates, and authored clean Liquid schemas for promo banners, size guides, and FAQs.',
       triImages: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJ1-d0YXLCxVVSG_casa-eladio-tri-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Interior of Eladio Dieste House",
+          src: 'https://images.unsplash.com/photo-1539278383962-a7774385fa02?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Modular Shopify OS 2.0 sections',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJ1-d0YXLCxVVSH_casa-eladio-tri-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Courtyard and vaults of Eladio Dieste House",
+          src: 'https://images.unsplash.com/photo-1677693972403-db681288b5da?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Product detail page with variants and metafields',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJ1-t0YXLCxVVSI_casa-eladio-tri-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Brick detail at Eladio Dieste House",
+          src: 'https://images.unsplash.com/photo-1525373698358-041e3a460346?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Slide-out cart connected to Shopify Ajax API',
           width: 912,
           height: 1200,
-          credits: "Photos: Archivo SMA (FADU, UDELAR)",
+          credits: 'Shopify Theme · 2025',
         },
       ],
       quote2:
-        "The design sought, above all, to capture views of the sea without sacrificing the intimacy and sense of retreat of the home, achieving a balance between openness to the landscape and domestic protection.",
+        'The primary goal was lifting add-to-cart conversion by making variant selection, stock visibility, and shipping thresholds effortless before checkout.',
       body2:
-        "To this end, all rooms were oriented toward the north or northeast. Rather than designing a single large living space divided only by furniture, the project multiplied areas for shared living. This more complex structure—comprising a dining room, a common living area, and a study, all connected yet independent—allows inhabitants to choose between social interaction and privacy, offering a spatial flexibility that adapts to different moments of the day.",
+        'To achieve this, I combined streamlined Liquid templates with zero-bloat interactive scripts, delivering smooth collection filtering and instant cart quantity updates.',
       stack: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJfnd0YXLCxVVIu_casa-eladio-dieste-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Living spaces in Eladio Dieste House",
-          credits: "Photo: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1602576666092-bf6447a729fc?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Theme Editor customizable sections',
+          credits: 'Detail 01 · OS 2.0',
           description:
-            "Beyond the natural surroundings, Dieste sought to enrich the “human landscape” by encouraging visual contact among the inhabitants. For him, architecture should enable family members to see one another across different spaces, based on the premise that human connection is what truly gives meaning to views of the sea or the stars.",
+            'Flexible Liquid section schemas enabling non-technical teams to update hero banners, featured grids, and promotional strips.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJfqd0YXLCxVVIv_casa-eladio-dieste-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Measured openings at Eladio Dieste House",
-          credits: "Photo: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1504707748692-419802cf939d?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Slide-out cart and upsells',
+          credits: 'Detail 02 · Ajax Cart',
           description:
-            "For Dieste, openness to the exterior had to be balanced, calling into question the excessive use of glass in modern architecture. He argued that large glazed surfaces not only increase the cost of thermal conditioning in a temperate climate such as Uruguay’s, but more fundamentally, they dilute the sense of shelter that a home should provide. For this reason, openings were carefully measured, prioritizing an ancestral sense of protection and refuge.",
+            'Slide-out drawer featuring a live free-shipping bar, zero-reload quantity controls, and cross-sell product recommendations.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYJfsd0YXLCxVVIx_casa-eladio-dieste-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "English courtyard at Eladio Dieste House",
-          credits: "Photo: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1573867607131-872f83689352?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Shopify metafields and SEO',
+          credits: 'Detail 03 · Performance',
           description:
-            "To accommodate the eleven children according to age and gender, four bedrooms were required—more than could fit within the width of the plot. As a result, the bedroom for the four eldest children was placed on the ground floor and lit by an English courtyard, avoiding the need for an upper floor that would have complicated circulation and altered the scale of the interior patios.",
+            'Structured metafields for product specs, JSON-LD rich snippets, and responsive image sizing.',
         },
       ],
       outro: {
-        location: "Location: Mar Antártico 1227, Montevideo, Uruguay",
+        location: 'Stack: Shopify, Liquid, Storefront API, CSS/JS',
         quote:
-          "“Suffice it to say that, for strictly rational reasons of construction economy, quality of environmental performance, and level of finish, it is very difficult to build a house of this kind using a material more suitable than brick.”",
-        src: "https://images.prismic.io/eladio-dieste/aYJfJN0YXLCxVVIp_casa-eladio-dieste-outro.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Exterior view of Eladio Dieste House",
+          '“Sweating every detail of the storefront—from first paint to the buy button—directly moves the needle in Shopify.”',
+        src: 'https://images.unsplash.com/photo-1586880244406-556ebe35f282?auto=format&fit=crop&w=1150&h=1710&q=80',
+        alt: 'Summary of Shopify Storefront project',
         width: 1150,
         height: 1710,
-        credits: "Photo: Archivo SMA (FADU, UDELAR)",
+        credits: 'Allwyn · Shopify',
       },
     },
   },
-  "iglesia-de-san-pedro": {
-    uid: "iglesia-de-san-pedro",
-    year: "1967",
+  'ecommerce-engine': {
+    uid: 'ecommerce-engine',
+    year: '2025',
     es: {
       seo: {
-        title: "Iglesia de San Pedro - Eladio Dieste",
+        title: 'Motor E-Commerce - Allwyn',
         description:
-          "Iglesia de San Pedro (Durazno, 1967) de Eladio Dieste. Reconstrucción tras un incendio con nave basilical y bóvedas de ladrillo armado.",
+          'Aplicación e-commerce en React con catálogo filtrable, gestión de carrito persistente, checkout y seguimiento de pedidos.',
         ogImage:
-          "https://images.prismic.io/eladio-dieste/abHhgFxvIZEnjlst_MiniaturaIglesiadeSanPedro.jpg?auto=format,compress&rect=0,0,1200,630&w=2400&h=1260",
+          'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?auto=format&fit=crop&w=2400&h=1260&q=80',
       },
-      title: "Iglesia de San Pedro",
-      locationShort: "Durazno",
+      title: 'Motor E-Commerce',
+      locationShort: 'Catálogo & Checkout',
       heroImage: {
-        src: "https://images.prismic.io/eladio-dieste/aYF34t0YXLCxVShk_iglesia-de-san-pedro-durazno.jpg?auto=format,compress",
-        alt: "Iglesia de San Pedro",
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        src: 'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Motor E-Commerce',
+        credits: 'Rol: Front-End Developer',
       },
       introPrimary:
-        "Tras un incendio en el 67 quedando en pie solo la fachada y el pórtico de entrada. El arreglo debía comprender solo la nave y el presbiterio. La fachada existente, y el espacio de la nave, sugerían la solución adoptada. Una iglesia de tipo basilical con dos naves laterales bajas y una nave central. La pared que salva la diferencia de altura entre las naves laterales y la principal, se trató como una gran viga precomprimida, mixta de ladrillo y hormigón.",
+        'Desarrollé una plataforma e-commerce completa orientada a catálogos extensos, con filtros por categoría, atributos y rango de precios sincronizados en la URL para permitir compartir búsquedas y mantener el estado al navegar.',
       introSecondary:
-        "El presbiterio es una torre, en la forma en planta de un medio octógono, dos de cuyas cercas coinciden con las paredes de la nave principal prolongadas.",
+        'El flujo de compra integra validación de stock en tiempo real, cupones de descuento y resumen claro de impuestos y envío antes de confirmar el pago.',
       fullBleed: {
-        src: "https://images.prismic.io/eladio-dieste/aYF4Mt0YXLCxVShs_home-hero.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Nave central de la Iglesia de San Pedro",
+        src: 'https://images.unsplash.com/photo-1688561807971-728cd39eb71c?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Experiencia de navegación en catálogo e-commerce',
         width: 2888,
         height: 1800,
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        credits: 'E-Commerce · React · State',
         caption:
-          "Esta obra temprana de Dieste, fue creada desde su más íntima convicción religiosa y busca expresar, arquitectónicamente, el contenido mismo del ritual, respondiendo de un modo claro y sentido a las necesidades de los fieles.",
+          'La arquitectura separa claramente el estado del catálogo, el carrito persistente y los pasos del checkout para evitar recargas innecesarias y prevenir errores en la creación de órdenes.',
       },
       quote1:
-        '"El arreglo que se nos pidió, debía comprender solo la nave y el presbiterio. La fachada existente, y el espacio de la nave, sugerían la solución adoptada. Una iglesia de tipo basilical con dos naves laterales bajas y una nave central..."',
+        '“En comercio electrónico, cada fricción en filtros, variantes o dirección de entrega cuesta ventas. La claridad del estado lo es todo.”',
       body1:
-        "La albañilería antigua, en la que se alojó la armadura necesaria para absorber los efectos del viento, se revistió de ladrillo a la vista, manteniendo las hermosas proporciones existentes. Las pilastras adosadas eran indispensables para resistir el viento sobre la pared.",
+        'Implementé persistencia de carrito, manejo de errores en pasarela de pagos y vistas de historial de pedidos con estados de despacho en tiempo real.',
       triImages: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5i90YXLCxVSiS_san-pedro-tri-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Detalle interior de la Iglesia de San Pedro",
+          src: 'https://images.unsplash.com/photo-1612103198005-b238154f4590?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Filtros combinados de catálogo',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5t90YXLCxVSiY_san-pedro-tri-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Rosetón de ladrillo de la Iglesia de San Pedro",
+          src: 'https://images.unsplash.com/photo-1680016661694-1cd3faf31c3a?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Checkout paso a paso',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5ot0YXLCxVSiW_san-pedro-tri-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Estructura plegada de la Iglesia de San Pedro",
+          src: 'https://images.unsplash.com/photo-1576153192396-180ecef2a715?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Panel de órdenes y estado de envío',
           width: 912,
           height: 1200,
-          credits: "Fotos: Archivo SMA (FADU, UDELAR)",
+          credits: 'E-Commerce · 2025',
         },
       ],
       quote2:
-        '"Para dar en su solución hay que saber que el ladrillo, el mortero y el hierro forman una unidad tan válida como el hormigón armado. Se podrá luego estudiar ancho de juntas, recubrimientos, etc., pero su construcción prueba, irrefutablemente, su viabilidad..."',
+        '“Estandarizar los datos de producto, precios e inventario entre storefront y backend eliminó discrepancias al momento de pagar.”',
       body2:
-        "Se utilizaron estructuras plegadas y precomprimidas de ladrillo armado, destacando el uso innovador de este material por su resistencia, ligereza y calidez. Las naves laterales se cubrieron con losas de 6,20 m de luz y la nave central con una lámina plegada de 32 m de luz y 8 cm de espesor. Las paredes laterales también funcionan como vigas estructurales.",
+        'También optimicé la carga diferida de grillas, el prefetch de rutas de producto y la accesibilidad por teclado en modales de carrito y formularios de envío.',
       stack: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5Id0YXLCxVSiM_san-pedro-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Lucernario de ladrillo de la Iglesia de San Pedro",
-          credits: "Foto: Lauro Rocha",
+          src: 'https://images.unsplash.com/photo-1688561808434-886a6dd97b8c?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Exploración de catálogo con filtros en URL',
+          credits: 'Flujo 01 · Catálogo',
           description:
-            "La torre se construyó sobre una plataforma sostenida por dos muros delgados de 11 cm de espesor, con un armado mínimo. El presbiterio se cubre con una cúpula de geometría poliédrica, y en el lado norte de la torre se abrió un gran lucernario de ladrillo, liviano y sin estructura metálica, donde los vidrios fueron colocados directamente sobre la mampostería.",
+            'Grilla de productos con ordenamiento, filtros facetados en query params y tarjetas con cambio rápido de variante.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5Bt0YXLCxVSiJ_san-pedro-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Rosetón hexagonal de ladrillo en Durazno",
-          credits: "Foto: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Flujo de checkout y validación',
+          credits: 'Flujo 02 · Checkout',
           description:
-            "Dieste resolvió la transmisión de cargas del lucernario descargándolas en los rayos inferiores, que trabajaban a compresión y presentaban riesgo de pandeo. Para estabilizar el sistema, aplicó tracción a los rayos superiores, cortándolos, calentándolos y soldándolos. Estos rayos se anclaron a un marco de acero ubicado en la junta del hexágono más pequeño del rosetón.",
+            'Formulario por pasos con autocompletado de dirección, aplicación de cupones y verificación de stock antes del cobro.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF46t0YXLCxVSiF_san-pedro-exterior.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Exterior de la Iglesia de San Pedro",
-          credits: "Foto: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1770013413878-2530e2c3d82b?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Seguimiento de pedidos post-compra',
+          credits: 'Flujo 03 · Post-Compra',
           description:
-            "La cubierta de la nave central es una estructura plegada, también precomprimida y de 32 mts de luz y 8 cm de espesor, que apoya en la mampostería de la fachada y en el pórtico de la entrada del presbiterio.",
+            'Confirmación de orden y portal de cliente con detalle de ítems, facturas y estado actualizado de entrega.',
         },
       ],
       outro: {
-        location: "Ubicación: Jose Batlle y Ordóñez 622, Durazno, Uruguay",
+        location: 'Stack: React, React Router, Tailwind CSS, Payment APIs',
         quote:
-          "“Hice entonces un pórtico de hormigón armado que llevara el peso del campanario a las viejas paredes de modo de construir en ellas algo que hiciera que se llevaran una última imagen noble y hasta exultante.”",
-        src: "https://images.prismic.io/eladio-dieste/aYF4id0YXLCxVSh7_san-pedro-outro.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Pórtico de la Iglesia de San Pedro",
+          '“Un buen flujo e-commerce acompaña al comprador sin estorbar, desde el descubrimiento hasta la entrega.”',
+        src: 'https://images.unsplash.com/photo-1597239450996-ea7c2c564412?auto=format&fit=crop&w=1150&h=1710&q=80',
+        alt: 'Resumen de Motor E-Commerce',
         width: 1150,
         height: 1710,
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        credits: 'Allwyn · E-Commerce',
       },
     },
     en: {
       seo: {
-        title: "Church of San Pedro - Eladio Dieste",
+        title: 'E-Commerce Engine - Allwyn',
         description:
-          "Church of San Pedro (Durazno, 1967) by Eladio Dieste. Post-fire reconstruction with a basilica plan and reinforced-brick vaults.",
+          'React e-commerce web application built by Allwyn featuring URL-synced filtering, persistent cart, checkout flow, and order tracking.',
         ogImage:
-          "https://images.prismic.io/eladio-dieste/abHhgFxvIZEnjlst_MiniaturaIglesiadeSanPedro.jpg?auto=format,compress&rect=0,0,1200,630&w=2400&h=1260",
+          'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?auto=format&fit=crop&w=2400&h=1260&q=80',
       },
-      title: "Church of San Pedro",
-      locationShort: "Durazno",
+      title: 'E-Commerce Engine',
+      locationShort: 'Catalog & Checkout',
       heroImage: {
-        src: "https://images.prismic.io/eladio-dieste/aYF34t0YXLCxVShk_iglesia-de-san-pedro-durazno.jpg?auto=format,compress",
-        alt: "Church of San Pedro",
-        credits: "Photo: Archivo SMA (FADU, UDELAR)",
+        src: 'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?auto=format&fit=crop&w=1920&q=80',
+        alt: 'E-Commerce Engine',
+        credits: 'Role: Front-End Developer',
       },
       introPrimary:
-        "Following a fire in 1967, only the facade and the entrance portico remained standing. The restoration was tasked with addressing only the nave and the presbytery. The existing facade and the interior volume suggested the final solution: a basilica-style church featuring a central nave flanked by two lower side aisles. The wall bridging the height difference between the aisles and the main nave was treated as a large pre-compressed beam, a hybrid of brick and concrete.",
+        'Built an end-to-end e-commerce storefront designed for large product catalogs, with category, attribute, and price-range filters synced to URL parameters so searches remain shareable and preserved across navigation.',
       introSecondary:
-        "The presbytery takes the form of a tower with a semi-octagonal floor plan, where two sides extend directly from the walls of the main nave.",
+        'The checkout flow handles live stock checks, discount codes, and transparent tax and shipping breakdowns prior to payment confirmation.',
       fullBleed: {
-        src: "https://images.prismic.io/eladio-dieste/aYF4Mt0YXLCxVShs_home-hero.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Central nave of the Church of San Pedro",
-        width: 2888,
+        src: 'https://images.unsplash.com/photo-1688561807971-728cd39eb71c?auto=format&fit=crop&w=1920&q=80',
+        alt: 'E-commerce catalog browsing flow',
+        width: 2880,
         height: 1800,
-        credits: "Photo: SMA Archive (FADU, UDELAR)",
+        credits: 'E-Commerce · React · State',
         caption:
-          "This early work by Dieste was born from his profound religious conviction; it seeks to architecturally express the very essence of ritual while responding with clarity and feeling to the needs of the congregation.",
+          'Clean separation between catalog queries, persistent cart state, and checkout steps prevents redundant reloads and eliminates order-creation race conditions.',
       },
       quote1:
-        '"The restoration requested of us was to cover only the nave and the presbytery. The existing facade and the proportions of the nave guided our approach: a basilica-type church with two low side aisles and a central nave..."',
+        '“In e-commerce, every extra bit of friction in filters, variants, or shipping forms costs conversions. Predictable state is everything.”',
       body1:
-        "The original masonry, which housed the reinforcement necessary to withstand wind loads, was clad in exposed brick to preserve the beautiful existing proportions. The attached pilasters were essential for providing wind resistance to the walls.",
+        'Implemented persistent cart storage, resilient payment error recovery, and customer order-history views with live fulfillment status.',
       triImages: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5i90YXLCxVSiS_san-pedro-tri-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Interior detail of Church of San Pedro",
+          src: 'https://images.unsplash.com/photo-1612103198005-b238154f4590?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Combined catalog filtering',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5t90YXLCxVSiY_san-pedro-tri-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Brick rose window of Church of San Pedro",
+          src: 'https://images.unsplash.com/photo-1680016661694-1cd3faf31c3a?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Step-by-step checkout experience',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5ot0YXLCxVSiW_san-pedro-tri-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Folded brick roof of Church of San Pedro",
+          src: 'https://images.unsplash.com/photo-1576153192396-180ecef2a715?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Order dashboard and shipping tracking',
           width: 912,
           height: 1200,
-          credits: "Photos: Archivo SMA (FADU, UDELAR)",
+          credits: 'E-Commerce · 2025',
         },
       ],
       quote2:
-        '"To find the right solution, one must understand that brick, mortar, and iron form a unity just as valid as reinforced concrete. One can later study joint widths or coverings, but its construction proves, irrefutablely, its viability..."',
+        '“Standardizing product, pricing, and inventory schemas between storefront and backend prevented checkout discrepancies.”',
       body2:
-        "Dieste utilized folded and pre-compressed reinforced brick structures, highlighting the innovative use of the material for its strength, lightness, and warmth. The side aisles were covered with slabs spanning 6.20 m, while the central nave features a folded plate spanning 32 m with a thickness of only 8 cm. The side walls also function as structural beams.",
+        'Also tuned lazy image loading across grids, product route prefetching, and full keyboard accessibility across cart drawers and shipping forms.',
       stack: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5Id0YXLCxVSiM_san-pedro-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Brick skylight at Church of San Pedro",
-          credits: "Photo: Lauro Rocha",
+          src: 'https://images.unsplash.com/photo-1688561808434-886a6dd97b8c?auto=format&fit=crop&w=1920&q=80',
+          alt: 'URL-driven catalog discovery',
+          credits: 'Flow 01 · Catalog',
           description:
-            "The tower was built upon a platform supported by two thin walls, just 11 cm thick, with minimal reinforcement. The presbytery is crowned by a polyhedral dome. On the north side of the tower, a large brick rose window was opened; it is lightweight and lacks a metal frame, with the glass panes set directly into the masonry.",
+            'Responsive product grid with sorting, query-param faceted filters, and quick variant switching on cards.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF5Bt0YXLCxVSiJ_san-pedro-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Hexagonal brick rose window in Durazno",
-          credits: "Photo: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Validated checkout flow',
+          credits: 'Flow 02 · Checkout',
           description:
-            "To manage the load transmission of the rose window, Dieste directed the weight through the lower spokes, which worked under compression and risked buckling. To stabilize the system, he applied tension to the upper spokes by cutting, heating, and welding them. These spokes were anchored to a steel frame located at the joint of the smallest hexagon of the window.",
+            'Multi-step checkout with address autofill, promo code validation, and pre-payment inventory verification.',
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF46t0YXLCxVSiF_san-pedro-exterior.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Exterior of Church of San Pedro",
-          credits: "Photo: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1770013413878-2530e2c3d82b?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Post-purchase order tracking',
+          credits: 'Flow 03 · Post-Purchase',
           description:
-            "The roof of the central nave is a folded structure, also pre-compressed, spanning 32 m with a thickness of 8 cm. It rests on the masonry of the facade and the entrance portico of the presbytery.",
+            'Order confirmation and customer portal displaying line items, receipts, and real-time shipment updates.',
         },
       ],
       outro: {
-        location: "Location: Jose Batlle y Ordóñez 622, Durazno, Uruguay",
+        location: 'Stack: React, React Router, Tailwind CSS, Payment APIs',
         quote:
-          "“I then designed a reinforced concrete portico that would transfer the weight of the bell tower to the old walls, building something upon them that would leave behind a final image that was noble, even exultant.”",
-        src: "https://images.prismic.io/eladio-dieste/aYF4id0YXLCxVSh7_san-pedro-outro.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Portico of Church of San Pedro",
+          '“Great e-commerce stays out of the buyer’s way—guiding them smoothly from discovery to delivery.”',
+        src: 'https://images.unsplash.com/photo-1597239450996-ea7c2c564412?auto=format&fit=crop&w=1150&h=1710&q=80',
+        alt: 'Summary of E-Commerce Engine project',
         width: 1150,
         height: 1710,
-        credits: "Photo: Archivo SMA (FADU, UDELAR)",
+        credits: 'Allwyn · E-Commerce',
       },
     },
   },
-  "citricola-saltena": {
-    uid: "citricola-saltena",
-    year: "1976",
+  'shopify-app-suite': {
+    uid: 'shopify-app-suite',
+    year: '2026',
     es: {
       seo: {
-        title: "Citrícola Salteña S.A. - Eladio Dieste",
+        title: 'Suite Shopify & CRM - Allwyn',
         description:
-          "Citrícola Salteña S.A. (Salto, 1976): nave industrial con 17 bóvedas de doble curvatura atensoradas en cerámica armada, obra de Eladio Dieste.",
+          'Integración directa entre tiendas Shopify y sistemas CRM mediante webhooks de pedidos, sincronización de clientes y automatización.',
         ogImage:
-          "https://images.prismic.io/eladio-dieste/abHhKFxvIZEnjlsm_MiniaturaCitri%CC%81colaSalten%CC%83aS.A..jpg?auto=format,compress&rect=0,0,1200,630&w=2400&h=1260",
+          'https://images.unsplash.com/photo-1619410283995-43d9134e7656?auto=format&fit=crop&w=2400&h=1260&q=80',
       },
-      title: "Citrícola Salteña S.A.",
-      locationShort: "Salto",
+      title: 'Suite Shopify & CRM',
+      locationShort: 'Webhooks & Sync',
       heroImage: {
-        src: "https://images.prismic.io/eladio-dieste/aYF6sd0YXLCxVSij_citricola-saltena-hero.jpg?auto=format,compress",
-        alt: "Citrícola Salteña S.A.",
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        src: 'https://images.unsplash.com/photo-1619410283995-43d9134e7656?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Suite Shopify & CRM',
+        credits: 'Rol: Shopify & CRM Integration',
       },
       introPrimary:
-        "La cubierta es el elemento más distintivo: un sistema de 17 bóvedas de doble curvatura atensoradas, ejecutadas en cerámica armada con bovedillas huecas. Para optimizar el confort térmico bajo el sol del norte uruguayo, el techo se protegió con una capa de mortero pintada de blanco, diseñada específicamente para reflejar la radiación solar.",
+        'Conecté tiendas Shopify con plataformas CRM internas para sincronizar automáticamente nuevos clientes, carritos abandonados, pedidos completados y reembolsos en un único flujo operativo.',
       introSecondary:
-        "Arquitectónicamente, el edificio destaca por su imponente luz libre de 45 metros entre pilares, resuelta mediante una estructura de hormigón armado sobre cimientos de pilotes perforados.",
+        'La arquitectura utiliza webhooks firmados de Shopify, colas de reintentos y mapeo limpio de etiquetas y metafields hacia los campos del CRM.',
       fullBleed: {
-        src: "https://images.prismic.io/eladio-dieste/aYF7sd0YXLCxVSix_citricola-full.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Vista interior de Citrícola Salteña S.A.",
+        src: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Flujo de integración Shopify y CRM',
         width: 2880,
         height: 1800,
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        credits: 'Shopify Admin API · Webhooks',
         caption:
-          "Este complejo de 4200 m2 se erige como el núcleo operativo de una próspera agroindustria. Su construcción no solo permitió procesar y empaquetar cítricos (especialmente naranjas) para la exportación directa desde el puerto de Montevideo, sino que también funcionó como un eje ordenador para el predio.",
+          'Cada compra o actualización de cliente dispara eventos validados que enriquecen el perfil en el CRM y activan campañas de seguimiento post-venta sin intervención manual.',
       },
       quote1:
-        "Este complejo de 4200 m2 se erige como el núcleo operativo de una próspera agroindustria. Su construcción no solo permitió procesar y empaquetar cítricos (especialmente naranjas) para la exportación directa desde el puerto de Montevideo, sino que también funcionó como un eje ordenador para el predio.",
+        'Unificar la tienda Shopify con el CRM eliminó la carga manual de pedidos, mantuvo sincronizado el historial de compras y dio visibilidad inmediata al equipo de soporte y ventas.',
       body1:
-        "La obra logró unificar visual y funcionalmente las diversas actividades de la firma, desde el mantenimiento de maquinaria hasta la logística de la flota de transporte.",
+        'Incluye paneles de estado de sincronización, logs de webhooks y herramientas rápidas para reprocesar eventos fallidos.',
       triImages: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF7Ft0YXLCxVSio_citricola-tri-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Bóvedas de doble curvatura en Citrícola Salteña",
+          src: 'https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Sincronización de clientes Shopify a CRM',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF7Id0YXLCxVSip_citricola-tri-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Estructura interior de Citrícola Salteña",
+          src: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Eventos de órdenes y carritos abandonados',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF7Ld0YXLCxVSiq_citricola-tri-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Cubierta industrial de ladrillo armado en Salto",
+          src: 'https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Monitor de webhooks y métricas de retención',
           width: 912,
           height: 1200,
-          credits: "Fotos: Archivo SMA (FADU, UDELAR)",
+          credits: 'Shopify + CRM · 2026',
         },
       ],
       quote2: null,
       body2: null,
       stack: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF7Zd0YXLCxVSis_citricola-slide-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Vista de bóvedas de Citrícola Salteña S.A.",
-          credits: "Foto: Archivo SMA (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Arquitectura unificada Shopify y CRM',
+          credits: 'Integración · Admin API & Webhooks',
           description: null,
         },
       ],
       outro: {
-        location: "Ubicación: Paraguay s/n y Ferreira, Salto, Uruguay",
+        location: 'Stack: Shopify APIs, Webhooks, CRM Workflows, React',
         quote:
-          "La envolvente se completa con muros de ladrillo hueco, mientras que la iluminación natural se resuelve de manera ingeniosa a través de cortes transversales en cada bóveda. Estos lucernarios, cerrados con vidrios y parantes metálicos, bañan el interior con luz cenital, garantizando un ambiente de trabajo eficiente y coherente con la filosofía de Dieste de utilizar los materiales de forma racional y expresiva.",
-        src: "https://images.prismic.io/eladio-dieste/aYF7lt0YXLCxVSiv_citricola-outro.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Detalle constructivo de Citrícola Salteña S.A.",
+          'Conectar las ventas de Shopify directamente con el CRM transforma cada compra en una oportunidad de retención y servicio personalizado.',
+        src: 'https://images.unsplash.com/photo-1542837336-d14bdf342f9b?auto=format&fit=crop&w=1150&h=1710&q=80',
+        alt: 'Resumen de Suite Shopify & CRM',
         width: 1150,
         height: 1710,
-        credits: "Foto: Archivo SMA (FADU, UDELAR)",
+        credits: 'Allwyn · Integraciones',
       },
     },
     en: {
       seo: {
-        title: "Citrícola Salteña S.A. - Eladio Dieste",
+        title: 'Shopify & CRM Suite - Allwyn',
         description:
-          "Citrícola Salteña S.A. (Salto, 1976): citrus packing facility by Eladio Dieste, crowned by 17 tensioned double-curvature brick vaults.",
+          'Direct integration between Shopify storefronts and CRM systems via order webhooks, customer sync, and post-purchase automation.',
         ogImage:
-          "https://images.prismic.io/eladio-dieste/abHhKFxvIZEnjlsm_MiniaturaCitri%CC%81colaSalten%CC%83aS.A..jpg?auto=format,compress&rect=0,0,1200,630&w=2400&h=1260",
+          'https://images.unsplash.com/photo-1619410283995-43d9134e7656?auto=format&fit=crop&w=2400&h=1260&q=80',
       },
-      title: "Citrícola Salteña S.A.",
-      locationShort: "Salto",
+      title: 'Shopify & CRM Suite',
+      locationShort: 'Webhooks & Sync',
       heroImage: {
-        src: "https://images.prismic.io/eladio-dieste/aYF6sd0YXLCxVSij_citricola-saltena-hero.jpg?auto=format,compress",
-        alt: "Citrícola Salteña S.A.",
-        credits: "Photo: Archivo SMA (FADU, UDELAR)",
+        src: 'https://images.unsplash.com/photo-1619410283995-43d9134e7656?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Shopify & CRM Suite',
+        credits: 'Role: Shopify & CRM Integration',
       },
       introPrimary:
-        "This industrial complex operates as a facility for sorting, grading, and packing citrus fruits, primarily oranges, for the domestic market. Its main structure is defined by a roof of tensioned double-curved vaults.",
+        'Connected Shopify stores directly with internal CRM platforms to automatically sync new customers, abandoned checkouts, completed orders, and refunds into one operational pipeline.',
       introSecondary:
-        "Architecturally, the building stands out for its remarkable 45-meter clear span between columns, achieved through a reinforced concrete structure supported on drilled pile foundations.",
+        'Built around HMAC-verified Shopify webhooks, retry queues, and clean field mapping from store tags and metafields into CRM records.',
       fullBleed: {
-        src: "https://images.prismic.io/eladio-dieste/aYF7sd0YXLCxVSix_citricola-full.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Interior of Citrícola Salteña S.A.",
+        src: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1920&q=80',
+        alt: 'Shopify and CRM integration flow',
         width: 2880,
         height: 1800,
-        credits: "Photo: SMA Archive (FADU, UDELAR)",
+        credits: 'Shopify Admin API · Webhooks',
         caption:
-          "The roof is the building’s most distinctive feature: a system of 17 tensioned double-curved vaults built in reinforced ceramic using hollow clay units. To improve thermal comfort under Uruguay’s northern sun, the roof was coated with a layer of white-painted mortar specifically designed to reflect solar radiation.",
+          'Every checkout or customer update triggers verified webhook events that enrich CRM profiles and kick off post-purchase follow-ups with zero manual data entry.',
       },
       quote1:
-        "This 4,200 m² complex serves as the operational core of a thriving agro-industrial enterprise. Its construction not only enabled the processing and packing of citrus fruits, especially oranges, for direct export from the port of Montevideo, but also structured the overall layout of the site.",
+        'Bridging Shopify and the CRM eliminated manual order entry, kept purchase histories accurate, and gave sales and support teams immediate context.',
       body1:
-        "The project unified the company’s various activities both visually and functionally, from machinery maintenance to transport-fleet logistics.",
+        'Includes sync status dashboards, webhook event logs, and one-click replay controls for failed deliveries.',
       triImages: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF7Ft0YXLCxVSio_citricola-tri-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Double-curvature vaults at Citrícola Salteña",
+          src: 'https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Shopify to CRM customer sync',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF7Id0YXLCxVSip_citricola-tri-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Interior structure of Citrícola Salteña",
+          src: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Order and abandoned checkout events',
           width: 912,
           height: 1200,
         },
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF7Ld0YXLCxVSiq_citricola-tri-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Industrial reinforced brick roof in Salto",
+          src: 'https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?auto=format&fit=crop&w=912&h=1200&q=80',
+          alt: 'Webhook monitor and retention metrics',
           width: 912,
           height: 1200,
-          credits: "Photos: Archivo SMA (FADU, UDELAR)",
+          credits: 'Shopify + CRM · 2026',
         },
       ],
       quote2: null,
       body2: null,
       stack: [
         {
-          src: "https://images.prismic.io/eladio-dieste/aYF7Zd0YXLCxVSis_citricola-slide-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
-          alt: "Vaults view of Citrícola Salteña S.A.",
-          credits: "Photo: SMA Archive (FADU, UDELAR)",
+          src: 'https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=1920&q=80',
+          alt: 'Unified Shopify and CRM architecture',
+          credits: 'Integration · Admin API & Webhooks',
           description: null,
         },
       ],
       outro: {
-        location:
-          "Location: Paraguay St. (no number) & Ferreira, Salto, Uruguay",
+        location: 'Stack: Shopify APIs, Webhooks, CRM Workflows, React',
         quote:
-          "The envelope is completed with hollow brick walls, while natural lighting is ingeniously achieved through transverse openings in each vault. These glazed skylights, framed with metal supports, fill the interior with overhead light, ensuring an efficient workspace aligned with Dieste’s philosophy of using materials in a rational yet expressive way.",
-        src: "https://images.prismic.io/eladio-dieste/aYF7lt0YXLCxVSiv_citricola-outro.jpg?auto=format%2Ccompress&fit=max&w=3840",
-        alt: "Construction detail of Citrícola Salteña S.A.",
+          'Connecting Shopify sales directly to your CRM turns every order into an opportunity for retention and tailored support.',
+        src: 'https://images.unsplash.com/photo-1542837336-d14bdf342f9b?auto=format&fit=crop&w=1150&h=1710&q=80',
+        alt: 'Summary of Shopify & CRM Suite',
         width: 1150,
         height: 1710,
-        credits: "Photo: SMA Archive (FADU, UDELAR)",
+        credits: 'Allwyn · Integrations',
       },
     },
   },
-};
+}
